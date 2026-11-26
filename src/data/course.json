@@ -64,8 +64,18 @@
     },
     {
       "id": "session-13",
-      "title": "هپاتیت",
+      "title": "هپاتیت حاد",
       "file": "session-13.json"
+    },
+    {
+      "id": "session-16",
+      "title": "DILI",
+      "file": "session-16.json"
+    },
+    {
+      "id": "session-17",
+      "title": "هپاتیت مزمن",
+      "file": "session-17.json"
     },
     {
       "id": "session-14",
@@ -76,6 +86,26 @@
       "id": "session-15",
       "title": "تومور های UGI",
       "file": "session-15.json"
+    },
+    {
+      "id": "session-18",
+      "title": "تومور های کولورکتال",
+      "file": "session-18.json"
+    },
+    {
+      "id": "session-19",
+      "title": "سوجذب",
+      "file": "session-19.json"
+    },
+    {
+      "id": "session-20",
+      "title": "توده های کبد",
+      "file": "session-20.json"
+    },
+    {
+      "id": "session-21",
+      "title": "کبد چرب",
+      "file": "session-21.json"
     }
   ]
 }

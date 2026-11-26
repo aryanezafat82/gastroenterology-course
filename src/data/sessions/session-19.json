@@ -1,0 +1,348 @@
+{
+  "session": {
+    "id": "session-19",
+    "title": "سوءجذب: رویکرد بالینی",
+    "shortTitle": "استاد مجتهدی",
+    "description": "مرور کوتاه و ساختاریافته مفاهیم، مکانیسم‌ها، تظاهرات و تست‌های ==سوءجذب== بر اساس فایل آموزشی",
+    "sections": [
+      {
+        "id": "section-01",
+        "title": "مفاهیم پایه و فیزیولوژی طبیعی",
+        "description": "تفکیک ==سوءجذب== از ==سوءهضم== و مرور شرایط لازم برای جذب طبیعی",
+        "cards": [
+          {
+            "id": "session-19-section-01-card-01",
+            "type": "info",
+            "title": "==سوءجذب== در برابر ==سوءهضم==",
+            "content": "==سوءجذب== کاهش جذب ماکرونوترینت‌ها و/یا میکرونوترینت‌ها است.\n==سوءجذب== نقص در فاز **mucosal** و ==سوءهضم== نقص در فاز **intraluminal** تعریف می‌شود."
+          },
+          {
+            "id": "session-19-section-01-card-02",
+            "type": "info",
+            "title": "نیازهای طبیعی جذب",
+            "content": "جذب طبیعی به این موارد وابسته است:\n- **mechanical mixing**\n- تولید آنزیم\n- تولید **bile salt**\n- عملکرد **mucosal**\n- خون‌رسانی\n- **intestinal motility**\n- **commensal gut flora**"
+          },
+          {
+            "id": "session-19-section-01-card-03",
+            "type": "info",
+            "title": "محل‌های جذب",
+            "content": "محل‌های جذب شامل:\n- کربوهیدرات‌ها، چربی‌ها، پروتئین‌ها\n- کلسیم، منیزیم، عناصر کمیاب، ویتامین‌ها\n- آهن، فولات، **vitamin B12**، **bile salts**، **short chain fatty acids**\n- آب و الکترولیت‌ها"
+          },
+          {
+            "id": "session-19-section-01-card-04",
+            "type": "info",
+            "title": "هضم و جذب چربی",
+            "content": "**Triglyceride** با **lipase** به ++2 fatty acids++ و ++1 monoglyceride++ تجزیه می‌شود.\nبا **bile salts** امولسیون و **micelle** تشکیل می‌شود.\nجذب در **epithelial cell**؛ سپس **triglyceride** و **chylomicron** به **lymphatics** می‌رود.\nمراحل: digestion → emulsification → absorption → distribution."
+          },
+          {
+            "id": "session-19-section-01-card-05",
+            "type": "info",
+            "title": "هضم و جذب کربوهیدرات و پروتئین",
+            "content": "**Protein** → **oligopeptides** → **AA** با **pancreatic proteases** و **mucosal peptidases**.\n**CHO** → **oligosaccharides** → **sugars** با **pancreatic amylase** و **mucosal disaccharidases**.\nمسیر: digestion → absorption → distribution."
+          },
+          {
+            "id": "session-19-section-01-card-06",
+            "type": "quiz",
+            "question": "در ==سوءهضم==، نقص اصلی در کدام فاز است؟",
+            "options": [
+              "فاز **mucosal**",
+              "فاز **intraluminal**",
+              "فاز **postabsorptive**",
+              "فاز **lymphatic**"
+            ],
+            "correctAnswer": 1,
+            "explanation": "==سوءهضم== نقص در فاز **intraluminal** است؛ ==سوءجذب== نقص فاز **mucosal** دارد."
+          }
+        ]
+      },
+      {
+        "id": "section-02",
+        "title": "طبقه‌بندی و مکانیسم‌ها",
+        "description": "دسته‌بندی ==سوءجذب== و مکانیسم‌های اصلی درگیر در چربی، کربوهیدرات و پروتئین",
+        "cards": [
+          {
+            "id": "session-19-section-02-card-01",
+            "type": "table",
+            "title": "طبقه‌بندی ==سوءجذب==",
+            "columns": [
+              "محور طبقه‌بندی",
+              "انواع"
+            ],
+            "rows": [
+              [
+                "محل",
+                "**Luminal**، **Mucosal**، **Postabsorptive**"
+              ],
+              [
+                "نمای بالینی",
+                "**Overt**، **Subclinical**، **Asymptomatic**"
+              ],
+              [
+                "گستردگی",
+                "**Global/Total**، **Partial**، **Selective**"
+              ],
+              [
+                "ماده",
+                "**CHO**، **Protein**، **Fat**"
+              ]
+            ]
+          },
+          {
+            "id": "session-19-section-02-card-02",
+            "type": "info",
+            "title": "فاز **Luminal**",
+            "content": "در فاز **Luminal**:\n- هیدرولیز سوبسترا: نقص/غیرفعال شدن آنزیم‌های گوارشی یا اختلال mixing\n- حل‌شدن چربی: کاهش ساخت/ترشح **bile salt** یا افزایش loss\n- دسترسی luminal: کاهش **gastric acid**/**intrinsic factor** یا مصرف باکتریایی"
+          },
+          {
+            "id": "session-19-section-02-card-03",
+            "type": "info",
+            "title": "فاز **Mucosal** و **Postabsorptive**",
+            "content": "**Mucosal**: نقص **brush border hydrolysis** و **epithelial transport**.\n**Postabsorptive**: اختلال پردازش **enterocyte** و **lymphatic**."
+          },
+          {
+            "id": "session-19-section-02-card-04",
+            "type": "table",
+            "title": "مکانیسم‌های ==سوءجذب== ماکرومغذی‌ها",
+            "columns": [
+              "نوع",
+              "مکانیسم‌ها"
+            ],
+            "rows": [
+              [
+                "چربی",
+                "**Pancreatic insufficiency**؛ نقص **bile acid**؛ **SIBO**؛ کاهش سطح جذب؛ نقص عملکرد **enterocyte**؛ اختلال **lymphatic**"
+              ],
+              [
+                "کربوهیدرات",
+                "نقص انتخابی **disaccharidase**؛ اختلال **brush border**/**enterocyte**؛ کاهش سطح مخاط؛ **pancreatic insufficiency**"
+              ],
+              [
+                "پروتئین",
+                "**Pancreatic insufficiency**؛ اختلال عملکرد **enterocyte**؛ کاهش سطح جذب؛ **protein-losing enteropathy**"
+              ]
+            ]
+          },
+          {
+            "id": "session-19-section-02-card-05",
+            "type": "quiz",
+            "question": "کدام مورد از مکانیسم‌های ==سوءجذب== چربی است؟",
+            "options": [
+              "نقص انتخابی **disaccharidase**",
+              "**Protein-losing enteropathy**",
+              "کاهش **bile acid**",
+              "کاهش سطح مخاط برای پروتئین"
+            ],
+            "correctAnswer": 2,
+            "explanation": "کاهش **bile acid** از مکانیسم‌های ==سوءجذب== چربی است."
+          },
+          {
+            "id": "session-19-section-02-card-06",
+            "type": "flashcard",
+            "question": "==سوءجذب انتخابی== چه معنایی دارد؟",
+            "answer": "درگیری تنها یک ماده؛ مانند **CHO**، **Protein** یا **Fat**."
+          }
+        ]
+      },
+      {
+        "id": "section-03",
+        "title": "تظاهرات بالینی و شرح‌حال",
+        "description": "علائم و نشانه‌های ==سوءجذب== و نکات مهم در تاریخچه و معاینه",
+        "cards": [
+          {
+            "id": "session-19-section-03-card-01",
+            "type": "info",
+            "title": "تظاهرات بالینی",
+            "content": "تظاهرات می‌تواند شامل:\n- ==اسهال==\n- ==استئاتوره==\n- کاهش وزن\n- نفخ، اتساع، گاز، **borborygmi**\n- بی‌اشتهایی یا پراشتهایی\n- تهوع، استفراغ\n- ناراحتی شکمی\n- آتروفی عضلانی\n- ادم\n- علائم/نشانه‌های کمبود ویتامین‌های خاص"
+          },
+          {
+            "id": "session-19-section-03-card-02",
+            "type": "info",
+            "title": "شرح‌حال و معاینه",
+            "content": "شرح‌حال:\n- سابقه جراحی GI\n- سابقه پانکراتیت مزمن\n- سابقه بیماری کبد/GI\n- سابقه **CTD**/دیابت\n- سابقه رادیوتراپی\n- رژیم و داروها\n- الکل/مواد\n- عفونت‌های مزمن سینوس/تنفسی\n- سفر اخیر\n- زمان شروع\n- عادات روده/مدفوع\n- شکایات GI/سیستمی همراه\n\nمعاینه: شواهد سوءتغذیه یا کمبود میکرونوترینت."
+          },
+          {
+            "id": "session-19-section-03-card-03",
+            "type": "quiz",
+            "question": "کدام گزینه در شرح‌حال بیمار با ==سوءجذب== مهم است؟",
+            "options": [
+              "سابقه جراحی GI",
+              "رنگ مو",
+              "قد پدر",
+              "گروه خونی"
+            ],
+            "correctAnswer": 0,
+            "explanation": "سابقه جراحی GI از نکات شرح‌حال در ==سوءجذب== است."
+          }
+        ]
+      },
+      {
+        "id": "section-04",
+        "title": "ارزیابی و تست‌های تشخیصی",
+        "description": "آزمایش‌های غربالگری، بررسی مدفوع، **D-xylose** و **Schilling test**",
+        "cards": [
+          {
+            "id": "session-19-section-04-card-01",
+            "type": "info",
+            "title": "نمای کلی تست‌ها",
+            "content": "تست‌های ارزیابی ==سوءجذب== شامل:\n- آزمایش خون\n- تعیین چربی مدفوع\n- تصویربرداری\n- اندوسکوپی با بیوپسی و آسپیرات\n- تست‌های تنفسی\n- **D-xylose**\n- **Schilling**\n- **Secretin/CCK**"
+          },
+          {
+            "id": "session-19-section-04-card-02",
+            "type": "info",
+            "title": "آزمایش‌های غربالگری خون",
+            "content": "**CBC**؛ الکترولیت‌ها، **Mg**، **Phos**، **Ca**؛ **Albumin**، پروتئین؛ **Vitamin B12**، **Folate**، **Iron**؛ تست‌های کبد؛ **PT/INR**، **cholesterol**؛ **Carotene** (؟)."
+          },
+          {
+            "id": "session-19-section-04-card-03",
+            "type": "info",
+            "title": "آزمایش‌های مدفوع",
+            "content": "بررسی ظاهری؛ **Hemoccult**؛ **O&P**؛ چربی کیفی."
+          },
+          {
+            "id": "session-19-section-04-card-04",
+            "type": "key_point",
+            "title": "تعیین کمی چربی مدفوع",
+            "content": "**Gold standard** برای تشخیص ==سوءهضم== است.\nجمع‌آوری ++72 ساعت++ optimal؛ نرمال ++<7 g/day++.\n@@استفاده بالینی محدود@@ به دلیل مشکلات جمع‌آوری/پردازش."
+          },
+          {
+            "id": "session-19-section-04-card-05",
+            "type": "info",
+            "title": "تعیین کیفی چربی مدفوع",
+            "content": "نمونه random؛ **Sudan stain** کیفی؛ semi-quantitative بر اساس تعداد/اندازه droplets؛ **acid steatocrit**.\n@@حساسیت کمتر برای استئاتوره خفیف-متوسط@@؛ تکرارپذیری متغیر؛ فقط در صورت abnormal کمک‌کننده."
+          },
+          {
+            "id": "session-19-section-04-card-06",
+            "type": "key_point",
+            "title": "**D-xylose**",
+            "content": "برای نشان دادن ==سوءجذب== ناشی از اختلال **mucosal** استفاده می‌شود.\nخوراکی ++25 g++؛ جمع‌آوری ادرار ++5 ساعت++ (نرمال ++>4 g++)؛ سرم ++1 و 3 ساعت++ (نرمال ++>20 mg/dl++ در 1 ساعت و ++>18.5 mg/dl++ در 3 ساعت).\n@@عوامل متعدد نتایج را تغییر می‌دهند@@ و نقش بالینی آن controversial است."
+          },
+          {
+            "id": "session-19-section-04-card-07",
+            "type": "info",
+            "title": "**Schilling test**",
+            "content": "برای تعیین علت کمبود **B12**.\n++1 mcg++ **radiolabeled cyanocobalamin** خوراکی و ++1 mg++ **B12** غیرنشان‌دار IM؛ جمع‌آوری ادرار ++24 ساعت++.\nبازیابی ++<9%++ abnormal.\n@@علل متعدد false positive/negative@@."
+          },
+          {
+            "id": "session-19-section-04-card-08",
+            "type": "table",
+            "title": "مراحل تست **Schilling**",
+            "columns": [
+              "شرایط",
+              "مرحله 1 (**B12**)",
+              "مرحله 2 (**IF**)",
+              "مرحله 3 (آنزیم‌ها)",
+              "مرحله 4 (آنتی‌بیوتیک)"
+            ],
+            "rows": [
+              [
+                "سوءجذب **B12**",
+                "کاهش",
+                "—",
+                "—",
+                "—"
+              ],
+              [
+                "**Pernicious anemia**",
+                "کاهش",
+                "طبیعی",
+                "—",
+                "—"
+              ],
+              [
+                "**Chronic pancreatitis**",
+                "کاهش",
+                "کاهش",
+                "طبیعی",
+                "—"
+              ],
+              [
+                "**SIBO**",
+                "کاهش",
+                "کاهش",
+                "کاهش",
+                "طبیعی"
+              ],
+              [
+                "**TI resection**",
+                "کاهش",
+                "کاهش",
+                "کاهش",
+                "کاهش"
+              ]
+            ]
+          },
+          {
+            "id": "session-19-section-04-card-09",
+            "type": "quiz",
+            "question": "در **Pernicious anemia**، نتیجه مرحله 2 تست **Schilling** چگونه است؟",
+            "options": [
+              "کاهش",
+              "طبیعی",
+              "افزایش",
+              "نامشخص"
+            ],
+            "correctAnswer": 1,
+            "explanation": "در **Pernicious anemia** مرحله 1 کاهش و مرحله 2 طبیعی است."
+          },
+          {
+            "id": "session-19-section-04-card-10",
+            "type": "quiz",
+            "question": "در تست **D-xylose**، جمع‌آوری ادرار ++5 ساعته++ نرمال چه مقداری است؟",
+            "options": [
+              "++>2 g++",
+              "++>4 g++",
+              "++>7 g++",
+              "++>9 g++"
+            ],
+            "correctAnswer": 1,
+            "explanation": "در تست **D-xylose**، ادرار ++5 ساعته++ نرمال ++>4 g++ است."
+          },
+          {
+            "id": "session-19-section-04-card-11",
+            "type": "flashcard",
+            "question": "حد نرمال چربی مدفوع در جمع‌آوری ++72 ساعته++؟",
+            "answer": "++<7 g/day++."
+          },
+          {
+            "id": "session-19-section-04-card-12",
+            "type": "flashcard",
+            "question": "بازیابی abnormal در **Schilling test**؟",
+            "answer": "++<9%++."
+          }
+        ]
+      },
+      {
+        "id": "section-05",
+        "title": "مرور سریع",
+        "description": "جمع‌بندی نکات کلیدی و اعداد مهم ==سوءجذب==",
+        "cards": [
+          {
+            "id": "session-19-section-05-card-01",
+            "type": "key_point",
+            "title": "جمع‌بندی افتراق",
+            "content": "==سوءهضم== = نقص **intraluminal**؛ ==سوءجذب== = نقص **mucosal**.\n**Pancreatic insufficiency** و نقص **bile acid** از مکانیسم‌های ==سوءجذب== چربی هستند."
+          },
+          {
+            "id": "session-19-section-05-card-02",
+            "type": "key_point",
+            "title": "اعداد کلیدی",
+            "content": "**Fecal fat** کمی: ++72 h++ و نرمال ++<7 g/day++.\n**D-xylose**: ++25 g++ خوراکی؛ ادرار ++5 h++ نرمال ++>4 g++.\n**Schilling**: بازیابی ++<9%++ abnormal."
+          },
+          {
+            "id": "session-19-section-05-card-03",
+            "type": "quiz",
+            "question": "کدام تست **Gold standard** تشخیص ==سوءهضم== است؟",
+            "options": [
+              "**D-xylose**",
+              "تعیین کمی چربی مدفوع",
+              "**Schilling**",
+              "**Secretin/CCK**"
+            ],
+            "correctAnswer": 1,
+            "explanation": "تعیین کمی چربی مدفوع **Gold standard** تشخیص ==سوءهضم== است."
+          }
+        ]
+      }
+    ]
+  }
+}

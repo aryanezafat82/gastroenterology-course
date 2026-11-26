@@ -31,7 +31,7 @@ export default function SampleQuestions() {
     if (permanently) markSeen('sample-questions-guide');
   }
 
-  if (exams.length === 0) {
+    if (exams.length === 0) {
     return (
       <div className="w-full overflow-x-hidden space-y-6">
         <header>
@@ -40,8 +40,21 @@ export default function SampleQuestions() {
           </h1>
         </header>
         <EmptyState
-          title="هنوز سوالی اضافه نشده"
-          description="سوالات به‌زودی اضافه می‌شوند."
+          title={
+            <>
+              برای مشاهده نمونه سوالات به{' '}
+              <a
+                href="https://gastroenterologycourse1402.github.io/GUMS/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-rose-600 underline underline-offset-4 hover:text-rose-700 dark:text-rose-400 dark:hover:text-rose-300"
+              >
+                این صفحه
+              </a>{' '}
+              مراجعه کنید.
+            </>
+          }
+          description="با تشکر از آقای جواد افضلیان"
         />
       </div>
     );
